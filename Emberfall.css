@@ -657,3 +657,26 @@ a:hover {
 .alert strong {
   color: #ffd27b !important;
 }
+
+/* ===== SN U H / TOP NOTIFICATION TEXT FIX ===== */
+/* Keep Lioden's notification banner dark and make all of its text readable. */
+html body .container.main .alert,
+html body .container.main [role="alert"],
+html body .container.main [class*="alert"] {
+  background: #281313 !important;
+  background-color: #281313 !important;
+  color: #ffe2b0 !important;
+  border-color: #bd7738 !important;
+}
+
+html body .container.main .alert *,
+html body .container.main [role="alert"] *,
+html body .container.main [class*="alert"] * {
+  color: #ffe2b0 !important;
+}
+
+html body .container.main .alert a,
+html body .container.main [role="alert"] a,
+html body .container.main [class*="alert"] a {
+  color: #ffbd63 !important;
+}
