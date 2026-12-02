@@ -680,3 +680,19 @@ html body .container.main [role="alert"] a,
 html body .container.main [class*="alert"] a {
   color: #ffbd63 !important;
 }
+
+/* ===== LIODEN SNUH NOTIFICATION FIX ===== */
+/* Exact element supplied from Inspect: <div class="feature auto center"> */
+html body div.feature.auto.center {
+  background: #281313 !important;
+  background-color: #281313 !important;
+  background-image: none !important;
+  color: #ffe2b0 !important;
+  -webkit-text-fill-color: #ffe2b0 !important;
+  border: 1px solid #bd7738 !important;
+}
+
+html body div.feature.auto.center * {
+  color: #ffe2b0 !important;
+  -webkit-text-fill-color: #ffe2b0 !important;
+}
